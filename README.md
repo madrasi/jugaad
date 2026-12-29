@@ -1,4 +1,6 @@
-# JUGAAD
+# [JUGAAD](https://en.wikipedia.org/wiki/Jugaad)
+
+**J**ust **U**se **G**rounded **A**uxiliaries for **A**ccelerated **D**ecoding
 
 **Speculative decoding for document OCR using external drafts**
 
