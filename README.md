@@ -1,8 +1,10 @@
-# [JUGAAD](https://en.wikipedia.org/wiki/Jugaad)
+# JUGAAD
 
 **J**ust **U**se **G**rounded **A**uxiliaries for **A**ccelerated **D**ecoding
 
 **Speculative decoding for document OCR using external drafts**
+
+[Blog](https://fwdpush.com/posts/jugaad/)
 
 JUGAAD uses text, table structure or LaTeX from a smaller recognizer to accelerate greedy decoding with [PaddleOCR-VL 1.8](https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.8). The verifier scores a block of draft tokens in parallel against the original image. On the first mismatch, it commits the matching prefix and its own prediction, discards the rejected cache entries, and realigns the draft using bounded edit distance.
 
